@@ -24,7 +24,7 @@
 - 🏅 **Joint 4th, top 5 PRs, Talk-N-Ops AI Buildathon** (Nasiko Labs × Paytm, Nov 2026): a [model-switch verdict for Nasiko's evals](https://github.com/Nasiko-Labs/nasiko/pull/379), built in a team of 2
 - 🥈 **2nd place, UI/UX Design Competition** (Revelations, 2026)
 - 🥉 **3rd place, Coding and Debugging Competition** (SHELLS 2026, Kristu Jayanti)
-- 🎮 Also built [**Sketch-to-Play**](https://github.com/kuheli7/sketch-to-play) for Gemini 4 Sprints and [**Lumi's Night Shift**](https://kuheli7.github.io/lumi-baby-moth/) for haX.baby (Nov and Oct 2026)
+- 🎮 Also built [**SecondEar**](https://github.com/kuheli7/secondear) for PromptWars × Quad, [**Terac Studio Merch**](https://github.com/kuheli7/terac-studio-merch) for an Apparel track, [**Sketch-to-Play**](https://github.com/kuheli7/sketch-to-play) for Gemini 4 Sprints and [**Lumi's Night Shift**](https://kuheli7.github.io/lumi-baby-moth/) for haX.baby (Oct to Dec 2026)
 
 ## 🛠️ Tech stack
 
@@ -54,7 +54,6 @@
 | 🌳 [**Policy Tree Editor**](https://github.com/kuheli7/tree-editor) · [live](https://tree-editor-glynac.vercel.app/tree) | A visual editor for compliance policy trees: drag-and-drop nodes, checks for orphans and circular references, auto-layout, undo/redo and JSON import/export | Next.js · TypeScript · React Flow · Zustand · Tailwind |
 | 🧠 [**MindCare**](https://github.com/kuheli7/MindCare) · [live](https://mindcaree.netlify.app/) | A team-built mental well-being platform for students, with assessments for stress, anxiety, burnout and sleep, JWT auth and separate student and admin views | React · Node.js · Express · MongoDB · JWT |
 | 🔌 [**HubSpot Deals ETL**](https://github.com/kuheli7/hubspot-deals-etl) | Pulls HubSpot CRM deals into PostgreSQL with checkpoints and rate limiting. A scan can pause, resume and recover after a crash | Flask-RESTX · dlt · PostgreSQL |
-| 🧱 [**Durable Job Queue**](https://github.com/kuheli7/durable-job-queue) | A job queue service on Postgres alone. Workers can die mid-job without losing work (leases, heartbeats and fencing tokens), failed jobs retry with backoff, and the same idempotency key never creates two jobs. Chaos and soak tests kill workers mid-job and check against what the partner API really received | Python · FastAPI · PostgreSQL · SQLAlchemy · Docker |
 
 <p align="center">
   <a href="https://tree-editor-glynac.vercel.app/tree"><img src="assets/demo-tree-editor.gif" width="49%" alt="Policy Tree Editor demo: opening a node's properties, searching nodes, adding a node from a template, auto-layout and dark mode" /></a>
@@ -73,7 +72,8 @@
 | Project | What it does | Built with |
 | --- | --- | --- |
 | ⚔️ [**App Review Battlecard**](https://github.com/kuheli7/app-review-battlecard) · [Apify Store](https://apify.com/kuheli7/app-review-battlecard) | 🥉 3rd place at Apify's AI Tools that Earn. Give it your app and up to 3 rivals: it sorts their recent 1–2★ reviews into complaint themes and returns one battlecard with opportunities, threats and what to fix first, in about 15 seconds. Numbers are computed in code, and AI-written lines are checked before use | TypeScript · Apify · OpenRouter |
-| 🎮 [**Sketch-to-Play**](https://github.com/kuheli7/sketch-to-play) · [live](https://sketch-to-play-1097141934092.asia-south1.run.app) | Draw a game level on paper, snap a photo and play it in the browser. Gemini reads the sketch, a solver checks the level can be finished, and you can fix tiles before you play. Built for Gemini 4 Sprints | Node.js · Gemini API · Canvas · Three.js · Cloud Run |
+| 🛡️ [**SecondEar**](https://github.com/kuheli7/secondear) · [live](https://secondear-app.vercel.app) | A calm second opinion for someone a scammer is pushing right now. Paste a message, share a screenshot or voice note, or let it listen to a call on speaker: it gives a plain verdict, the words to end the call and what the scammer will ask next. Offline rules set a safety floor, so a tricked model can never call an OTP request safe. English and five Indian languages | Node.js · Gemini API · PWA · Playwright |
+| 🎮 [**Sketch-to-Play**](https://github.com/kuheli7/sketch-to-play) · [demo video](https://drive.google.com/drive/folders/1p_ofTq21ihtRLtgmB4t3vLVX9TkrpCPk) | Draw a game level on paper, snap a photo and play it in the browser. Gemini reads the sketch, a solver checks the level can be finished, and you can fix tiles before you play. Built for Gemini 4 Sprints | Node.js · Gemini API · Canvas · Three.js |
 | 💳 [**CreditLens**](https://github.com/kuheli7/credit-risk-platform) · [live](https://creditlens-credit-risk-platform.onrender.com/?page=scoring) | Credit risk scoring with explainable underwriting (SHAP), policy rule derivation and natural-language questions about the portfolio | FastAPI · LightGBM · SHAP · Groq · Docker |
 | 🎙️ [**VoiceNav**](https://github.com/kuheli7/VoiceNav) | Hands-free browsing for people who can't use a mouse or keyboard: say "click add to cart" or "open the cheapest one". It runs a local LLM, so there's no cloud and no API cost. Accuracy went from 64% to 94% on a 50-command test set (82% on held-out commands) | JavaScript · FastAPI · Ollama |
 
@@ -105,6 +105,7 @@ Small business sites, because every café and mithai shop deserves a good menu:
 - 🍬 [**Gulab & Co.**](https://github.com/kuheli7/Gulab-and-Co): a custom dabba (box) builder with WhatsApp ordering
 - 🌿 [**Sip & Sage**](https://github.com/kuheli7/sip-and-sage-cafe): a café menu with table QR codes, a cart and a dark/light theme
 - 🥤 [**Brew & Bounce**](https://github.com/kuheli7/brew-and-bounce): "Big coffee. Bigger moods."
+- 👕 [**Terac Studio Merch**](https://github.com/kuheli7/terac-studio-merch) · [live](https://terac-studio-merch.vercel.app): a campaign-style merch shop for a design studio, with a scroll-driven campaign film and spec sheets
 
 ## 🌱 Where it started
 
