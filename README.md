@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/header.svg" width="100%" alt="Hi there, I'm Kuheli Begum: full-stack developer, cloud builder, data and AI/ML explorer." />
+  <a href="https://kuheli-begum.vercel.app/"><img src="assets/header.svg" width="100%" alt="Hi there, I'm Kuheli Begum: full-stack developer, cloud builder, data and AI/ML explorer. Visit my portfolio." /></a>
 </p>
 
 <p align="center">
