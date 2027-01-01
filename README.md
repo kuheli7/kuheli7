@@ -113,6 +113,8 @@ Small business sites, because every café and mithai shop deserves a good menu:
 - 🥤 [**Brew & Bounce**](https://github.com/kuheli7/brew-and-bounce): "Big coffee. Bigger moods."
 - 👕 [**Terac Studio Merch**](https://github.com/kuheli7/terac-studio-merch) · [live](https://terac-studio-merch.vercel.app): a campaign-style merch shop for a design studio, with a scroll-driven campaign film and spec sheets
 
+And one just for fun: 🐾 [**my storybook portfolio**](https://kuheli7-meow.vercel.app), the playful version of my main site, with a lot more kittens.
+
 ## 🌱 Where it started
 
 My first websites, built in my first trimester at CHRIST University:
